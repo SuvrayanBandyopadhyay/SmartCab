@@ -246,6 +246,14 @@ docker compose exec api python -m app.seed
 
 **Warning:** The seed script drops and recreates the application's database tables. Running it again resets existing application data.
 
+### Running Streamlit Frontend 
+To start the streamlit frontend, use the following commands
+```powershell
+pip install -r frontend/requirements.txt
+streamlit run frontend/app.py
+```
+
+
 ### Access the application
 
 - Streamlit frontend: `http://localhost:8501`
