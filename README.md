@@ -323,9 +323,6 @@ The test runner records execution time in milliseconds for each case.
 | Fastest test | 3.639 ms |
 | Slowest test | 52.354 ms |
 
-The initial failure was TC06, where the expected number of available slots did not match the actual seeded data. The expected result was corrected to reflect the interpreter's actual availability query.
-
-These figures measure interpreter and database execution, not end-to-end LLM response latency.
 
 ## 7. Trade-offs
 
