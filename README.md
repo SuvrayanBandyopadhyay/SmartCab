@@ -316,12 +316,12 @@ The test runner records execution time in milliseconds for each case.
 | Metric | Result |
 |---|---:|
 | Total test cases | 22 |
-| Passed | 21 |
-| Failed | 1 |
-| Pass percentage | 95.45% |
-| Average execution time | 15.730 ms |
-| Fastest test | 3.639 ms |
-| Slowest test | 52.354 ms |
+| Passed | 22 |
+| Failed | 0 |
+| Pass percentage | 100.00% |
+| Average execution time | 15.901 ms |
+| Fastest test | 3.705 ms |
+| Slowest test | 35.291 ms |
 
 
 ## 7. Trade-offs
